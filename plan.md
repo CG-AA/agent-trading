@@ -1,0 +1,6 @@
+- $4,000 USD capital pool
+- targeting mid-term US Equities
+- The core orchestration will run on an OCI Free Tier instance
+- using premium data feed like Polygon.io
+- execution hook into Alpaca Markets
+- statistical core like FinRL-X or QuantConnect Lean
